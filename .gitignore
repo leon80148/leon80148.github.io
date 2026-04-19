@@ -8,3 +8,10 @@ Thumbs.db
 
 # Logs
 *.log
+
+# GitHub Pages / Jekyll
+_site/
+.sass-cache/
+.jekyll-cache/
+.bundle/
+vendor/
